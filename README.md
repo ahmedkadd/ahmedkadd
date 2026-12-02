@@ -1,11 +1,12 @@
-I'm the founder and CEO of [ConstructScout](https://constructscout.com), a construction sales intelligence platform. Previously, I spent three years as a software engineer on the platform infrastructure team at Veeva Systems, building cloud software for the life sciences industry. I have a bachelor's and master's in computer science from the University of San Francisco.
+Software engineer in San Francisco focused on platform infrastructure, security, and privacy tooling.
 
-## Projects
+Previously spent three years on the platform infrastructure team at Veeva Systems (distributed file storage, AWS KMS encryption, SDKs, and application security), and founded [ConstructScout](https://constructscout.com). M.S. and B.S. in Computer Science from the University of San Francisco.
 
-- [Black Lager](https://github.com/black-lager): radio mesh text messaging with public key certificates. Won the Graduate Team Award from the University of San Francisco's Computer Science Department.
-- [BART Platform Sign Accuracy](https://ahmedkaddoura.com/bart-signs/): an internal tool that showed BART when its platform signs were inaccurate.
-- [BrainRunner](https://devpost.com/software/brainrunner): an endless runner you control with your brain. Won the device vertical at HackSC 2021.
-- [Wardell](https://wardell.io): a daily NBA player guessing game.
-- [24 Hour Fitness spam, fixed with one line of JavaScript](https://ahmedkaddoura.com/projects/24hf-unsubscribe/): reached #1 on the Hacker News front page.
-- [Ch3ss](https://github.com/jonrahoi/ch3ss): 3D chess inside a cube.
-- [Cafe 400](https://400.cafe): the Levantine trick-taking card game, in the browser.
+## Selected work
+
+- **[zec-watch](https://github.com/ahmedkadd/zec-watch)**: Rust CLI and HTTP watcher for scanning and decrypting Zcash Orchard shielded memos via `lightwalletd` gRPC (`librustzcash`, `orchard`, `zip32`, `tonic`, `axum`).
+- **[Black Lager](https://github.com/black-lager)**: Off-grid radio mesh text messaging with public-key certificates on Meshtastic (C++, Python, Protobufs). Graduate Team Award, USF CS; design adopted into Meshtastic v2.5 native PKI.
+- **[Resh](https://github.com/ahmedkadd/resh)**: Zero-telemetry Apple Silicon menu bar app and CLI for external monitor backlight control over DDC/CI and IOKit (Swift 6).
+- **[24 Hour Fitness spam, fixed with one line of JavaScript](https://ahmedkaddoura.com/projects/24hf-unsubscribe/)**: Reverse-engineered a broken OneTrust unsubscribe flow; reached #1 on the Hacker News front page.
+- **[BART Platform Sign Accuracy](https://ahmedkaddoura.com/bart-signs/)**: Splunk analytics and control-room dashboards tracking BART platform sign accuracy.
+- **[Wardell](https://wardell.io)** / **[Ch3ss](https://ch3ss.world)** / **[Cafe 400](https://400.cafe)**: Browser games and side projects.
